@@ -14,6 +14,8 @@ targets:
     platform: iOS
     sources:
       - path: RGBA89a
+        excludes:
+          - "App/Info.plist"
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.rgba89a.app
@@ -22,9 +24,7 @@ targets:
         SWIFT_OBJC_BRIDGING_HEADER: RGBA89a/RGBA89a-Bridging-Header.h
         MTL_ENABLE_DEBUG_INFO: INCLUDE_SOURCE
         GENERATE_INFOPLIST_FILE: false
-        CODE_SIGN_STYLE: Manual
-        CODE_SIGN_IDENTITY: "-"
-        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
         PRODUCT_NAME: RGBA89a
         SWIFT_EMIT_LOC_STRINGS: "YES"
         ENABLE_PREVIEWS: "YES"
