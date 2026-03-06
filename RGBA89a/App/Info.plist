@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>RGBA89a captures RAW photos to create animated GIFs with perceptual quality analysis.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Microphone access is required for video capture configuration.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>RGBA89a saves GIFs to your photo library.</string>
+</dict>
+</plist>

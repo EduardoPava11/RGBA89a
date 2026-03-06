@@ -1,0 +1,31 @@
+name: RGBA89a
+options:
+  bundleIdPrefix: com.rgba89a
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "26.2"
+  defaultConfig: Debug
+settings:
+  base:
+    SWIFT_VERSION: "6.2"
+targets:
+  RGBA89a:
+    type: application
+    platform: iOS
+    sources:
+      - path: RGBA89a
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rgba89a.app
+        INFOPLIST_FILE: RGBA89a/App/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_OBJC_BRIDGING_HEADER: RGBA89a/RGBA89a-Bridging-Header.h
+        MTL_ENABLE_DEBUG_INFO: INCLUDE_SOURCE
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        PRODUCT_NAME: RGBA89a
+        SWIFT_EMIT_LOC_STRINGS: "YES"
+        ENABLE_PREVIEWS: "YES"
+    dependencies: []
